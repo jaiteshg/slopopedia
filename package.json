@@ -1,0 +1,19 @@
+{
+  "name": "slopopedia",
+  "version": "0.1.0",
+  "description": "The open design patterns knowledge base",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "design-patterns",
+    "documentation",
+    "patterns",
+    "knowledge-base"
+  ],
+  "author": "",
+  "license": "CC0-1.0",
+  "devDependencies": {}
+}
